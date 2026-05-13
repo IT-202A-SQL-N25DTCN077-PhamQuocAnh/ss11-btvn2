@@ -1,0 +1,3 @@
+# Phân tích lỗi của khối lệnh
+- Trong mã nguồn lỗi không có điều kiện để check xem tham số quantity nhập vào có là số dương hay không, nên khi chạy có thể xảy ra lỗi làm hao hụt dữ liệu nếu người dùng vô tình nhập giá trị âm vào tham số
+- Nên ở đây ta sử dụng IF để kiểm tra điều kiện đầu vào của tham số sao cho chắc chắn rằng khi thêm vào phải chắc chắn âm mới thêm còn nếu âm thì sẽ thông báo rằng 'Invalid Quantity' bạn đã nhập sai số lượng rồi và sẽ không chạy khối lệnh ở dưới.
